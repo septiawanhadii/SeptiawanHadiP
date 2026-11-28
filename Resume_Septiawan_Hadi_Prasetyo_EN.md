@@ -65,6 +65,8 @@ Active 7th-semester Software Engineering student at Universitas Pendidikan Indon
 
 ### PROFESSIONAL CERTIFICATIONS
 * **Google Skills Public Profile (Silver League • 915 pts)** – *Google Skills* ([Verified Profile](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb))
+* **Certified LLM Security Expert (CLLMSE) (2026)** – *Red Team Leaders* ([Verified](https://courses.redteamleaders.com/exam-completion/2a8bfb57febd5a1e))
+* **Certified LLM Security Professional (CLLMSP) (2026)** – *Red Team Leaders* ([Verified](https://courses.redteamleaders.com/exam-completion/b1dbf94f23d0180d))
 * **Certified Cybersecurity Educator Professional (CCEP) (2026)** – *Red Team Leaders* ([Verified](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
 * **Gemini Certified Student (University) (2026–2029)** – *Google for Education (Gemini Academy)*
 * **Gen AI: Beyond the Chatbot (2026)** – *Google Skills* ([Verified Badge](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))

@@ -65,6 +65,8 @@ Mahasiswa aktif Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia (UP
 
 ### SERTIFIKASI PROFESIONAL TERPILIH
 * **Google Skills Public Profile (Silver League • 915 pts)** – *Google Skills*
+* **Certified LLM Security Expert (CLLMSE) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/2a8bfb57febd5a1e))
+* **Certified LLM Security Professional (CLLMSP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/b1dbf94f23d0180d))
 * **Certified Cybersecurity Educator Professional (CCEP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
 * **Siswa Tersertifikasi Gemini (Universitas) (2026–2029)** – *Google for Education (Gemini Academy)*
 * **Gen AI: Beyond the Chatbot (2026)** – *Google Skills*

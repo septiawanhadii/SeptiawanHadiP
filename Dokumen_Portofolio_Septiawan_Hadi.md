@@ -121,9 +121,9 @@ Berikut adalah daftar proyek pengembangan perangkat lunak yang telah saya rancan
    - [Link Jurnal UI ScholarHub](https://scholarhub.ui.ac.id/bikfokes/vol6/iss3/2/)
 2. **Jurnal Ilmiah (2024)**: *"Penggunaan Teknologi Wearable: Untuk Optimalisasi Kebutuhan Atlet dan Masyarakat dalam Berolahraga"* &mdash; Diterbitkan pada Jurnal Multidisiplin Inovatif.
    - [Link Jurnal](https://share.google/cIGWU3pLw7lsQMdRJ)
-3. **Artikel Publikasi (2025)**: *"Audiensi Pemilu BEM Kampus UPI di Cibiru"* &mdash; Diterbitkan oleh UPI Cibiru.
+5. **Artikel Publikasi (2025)**: *"Audiensi Pemilu BEM Kampus UPI di Cibiru"* &mdash; Diterbitkan oleh UPI Cibiru.
    - [Link Artikel](https://kd-cibiru.upi.edu/index.php/component/content/article/audiensi-pemilu-bem-kampus-upi-di-cibiru?catid=28&Itemid=101)
-4. **Artikel Publikasi (2025)**: *"Pemilu BEM Tahun 2025 di Kampus UPI Cibiru: MPU, DPPU, dan KPU Siap Jalankan Tugas"* &mdash; Diterbitkan oleh UPI Cibiru.
+6. **Artikel Publikasi (2025)**: *"Pemilu BEM Tahun 2025 di Kampus UPI Cibiru: MPU, DPPU, dan KPU Siap Jalankan Tugas"* &mdash; Diterbitkan oleh UPI Cibiru.
    - [Link Artikel](https://kd-cibiru.upi.edu/index.php/component/content/article/pemilu-bem-tahun-2025-di-kampus-upi-cibiru-mpu-dppu-dan-kpu-siap-jalankan-tugas?catid=28&Itemid=101)
 
 ---
@@ -131,14 +131,16 @@ Berikut adalah daftar proyek pengembangan perangkat lunak yang telah saya rancan
 ## 🏅 SERTIFIKASI PROFESIONAL
 
 1. **Google Skills Public Profile (Silver League • 915 pts)** – *Google Skills* ([Profil Resmi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb))
-2. **Certified Cybersecurity Educator Professional (CCEP)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
-3. **Siswa Tersertifikasi Gemini (Universitas) (2026–2029)** – *Google for Education (Gemini Academy)*
-4. **Gen AI: Beyond the Chatbot** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
-5. **Machine Learning Operations (MLOps) for Generative AI** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
-6. **AI-Powered Performance Ads Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
-7. **Google Analytics Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/fed13720-838c-4f0e-93cc-63edadecc08c))
-8. **Membangun Aplikasi Gen AI dengan Microsoft Azure** – *Dicoding Indonesia* (Partner Microsoft)
-9. **Prompt Engineering untuk Software Developer** – *Dicoding Indonesia*
+1. **Certified LLM Security Expert (CLLMSE) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/2a8bfb57febd5a1e))
+2. **Certified LLM Security Professional (CLLMSP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/b1dbf94f23d0180d))
+5. **Certified Cybersecurity Educator Professional (CCEP)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
+5. **Siswa Tersertifikasi Gemini (Universitas) (2026–2029)** – *Google for Education (Gemini Academy)*
+6. **Gen AI: Beyond the Chatbot** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
+7. **Machine Learning Operations (MLOps) for Generative AI** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
+8. **AI-Powered Performance Ads Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
+9. **Google Analytics Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/fed13720-838c-4f0e-93cc-63edadecc08c))
+10. **Membangun Aplikasi Gen AI dengan Microsoft Azure** – *Dicoding Indonesia* (Partner Microsoft)
+11. **Prompt Engineering untuk Software Developer** – *Dicoding Indonesia*
 10. **Belajar Machine Learning untuk Pemula** – *Dicoding Indonesia*
 11. **Data Science dengan Microsoft Fabric** – *Dicoding Indonesia*
 12. **Belajar Data Science** – *Dicoding Indonesia*
