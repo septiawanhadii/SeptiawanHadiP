@@ -1,5 +1,5 @@
 # SEPTIAWAN HADI PRASETYO
-**Junior Developer & Research | Fullstack Developer | AI System Engineer**
+**Fullstack Developer (Web & Mobile) | AI Engineer | Local AI Builder**
 
 📍 Ciwidey, Kabupaten Bandung, Jawa Barat, Indonesia  
 ✉️ septiawanhadi38@gmail.com | 📞 +62 821-1252-1412  
@@ -8,7 +8,7 @@
 ---
 
 ### RINGKASAN PROFESIONAL
-Mahasiswa aktif Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia (UPI) semester 7 dengan pengalaman kerja praktis sebagai Software Engineer Magang di Nix Offset serta Fullstack Developer Magang di Dinas Komunikasi dan Informatika (Diskominfo) Kabupaten Bandung. Memiliki antusiasme dan keahlian tinggi dalam membangun produk digital secara menyeluruh (End-to-End), mulai dari perancangan antarmuka pengguna berbasis Human-Centered Design (Figma, Prototyping) hingga logika server (Python, SQL, REST API) serta integrasi kecerdasan buatan (Gen AI, MLOps, Machine Learning). Terbiasa bekerja dalam tim dengan metodologi adaptif dan berorientasi riset untuk menghasilkan sistem yang stabil, estetik, dan skalabel.
+Mahasiswa aktif Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia (UPI) semester 7 dengan pengalaman nyata di industri sebagai Fullstack Developer Magang di Diskominfo Kabupaten Bandung dan Software Engineer Magang di Nix Offset. Fokus pada pengembangan aplikasi end-to-end (Web & Mobile) menggunakan stack modern: Express.js, FastAPI, Laravel di sisi backend; React, Next.js, React Native/Expo di sisi frontend; PostgreSQL & MySQL untuk database; serta implementasi AI lokal (Local LLM via Ollama) dan cloud-based AI (Azure Gen AI, GCP, MLOps). Terbiasa bekerja dalam tim lintas fungsi dengan orientasi hasil dan pemikiran berbasis riset.
 
 ---
 
@@ -72,21 +72,11 @@ Mahasiswa aktif Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia (UP
 * **Certified LLM Security Professional (CLLMSP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/b1dbf94f23d0180d))
 * **Certified Cybersecurity Educator Professional (CCEP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
 * **Siswa Tersertifikasi Gemini (Universitas) (2026–2029)** – *Google for Education (Gemini Academy)*
-* **Gen AI: Beyond the Chatbot** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
-* **Machine Learning Operations (MLOps) for Generative AI** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
-* **AI-Powered Performance Ads Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
-* **Google Analytics Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/fed13720-838c-4f0e-93cc-63edadecc08c))
+* **Machine Learning Operations (MLOps) for Generative AI (2026)** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
+* **Gen AI: Beyond the Chatbot (2026)** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
 * **Membangun Aplikasi Gen AI dengan Microsoft Azure** – *Dicoding Indonesia*
 * **Prompt Engineering untuk Software Developer** – *Dicoding Indonesia*
-* **Belajar Machine Learning untuk Pemula** – *Dicoding Indonesia*
-* **Data Science dengan Microsoft Fabric** – *Dicoding Indonesia*
-* **Belajar Data Science** – *Dicoding Indonesia*
-* **Belajar Fundamental Pemrosesan Data** – *Dicoding Indonesia*
-* **Belajar Dasar Structured Query Language (SQL)** – *Dicoding Indonesia*
-* **Belajar Dasar Google Cloud** – *Dicoding Indonesia*
-* **Belajar Dasar AI** – *Dicoding Indonesia*
-* **Memulai Pemrograman dengan Python** – *Dicoding Indonesia*
-* **Financial Literacy** – *Dicoding Indonesia*
+* **AI-Powered Performance Ads Certification (2026)** – *Skillshop / Accredible* ([Verifikasi](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
 
 ---
 
@@ -97,9 +87,10 @@ Mahasiswa aktif Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia (UP
 ---
 
 ### KEAHLIAN TEKNIS
-* **Bahasa Pemrograman**: Python, JavaScript, HTML5, CSS3, SQL.
-* **Framework & Mobile**: React Native, Expo, Next.js, React, RESTful API.
-* **Backend & System**: Fullstack Engineering, Relational Database (SQL), Server Logic, System Integration.
-* **AI, Data & Cloud**: Generative AI (Microsoft Azure), MLOps, Prompt Engineering, Machine Learning, Data Science, Google Cloud Platform (GCP), Microsoft Fabric.
+* **Bahasa Pemrograman**: Python, JavaScript (ES6+), PHP, SQL, HTML5, CSS3.
+* **Frontend & Mobile**: React, Next.js, React Native (Expo).
+* **Backend & API**: Express.js (Node.js), FastAPI (Python), Laravel (PHP), RESTful API, Integrasi Sistem.
+* **Database**: PostgreSQL, MySQL, Perancangan Database Relasional.
+* **AI, Local AI & Cloud**: Generative AI (Microsoft Azure, GCP), Local LLM (Ollama), MLOps, Prompt Engineering, Machine Learning, Data Science, Microsoft Fabric, Firebase.
 * **Desain & Tools**: UI/UX Design, Figma, Wireframing, Prototyping, Human-Centered Design, Git, GitHub, VS Code.
 * **Metodologi & Riset**: Penulisan Karya Ilmiah, Riset Metodologis.

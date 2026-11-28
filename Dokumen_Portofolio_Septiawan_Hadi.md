@@ -12,11 +12,13 @@ Keahlian utama saya mencakup pembuatan aplikasi web dan mobile (React Native/Exp
 ---
 
 ## 🛠️ KEAHLIAN UTAMA & TEKNOLOGI
-
-* **Desain & Frontend/Mobile**: UI/UX Design, Figma, Prototyping, Human-Centered Design, React Native, Expo, Next.js, React, HTML5, CSS3, JavaScript.
-* **Backend & Database**: Fullstack Development, REST API, SQL, Python, IT Infrastructure, System Integration, Database Relasional.
-* **Kecerdasan Buatan & Data**: AI Integration, Generative AI (Azure), MLOps, Machine Learning, Data Science, Prompt Engineering, Microsoft Fabric, Google Cloud Platform (GCP).
-* **Riset & Akademis**: Riset Metodologis, Penulisan Karya Ilmiah, Financial Literacy.
+* **Bahasa Pemrograman**: Python, JavaScript (ES6+), PHP, SQL, HTML5, CSS3.
+* **Frontend & Mobile**: React, Next.js, React Native (Expo).
+* **Backend & API**: Express.js (Node.js), FastAPI (Python), Laravel (PHP), RESTful API, Integrasi Sistem.
+* **Database**: PostgreSQL, MySQL, Perancangan Database Relasional.
+* **AI, Local AI & Cloud**: Generative AI (Microsoft Azure, GCP), Local LLM (Ollama), MLOps, Prompt Engineering, Machine Learning, Data Science, Microsoft Fabric, Firebase.
+* **Desain & Tools**: UI/UX Design, Figma, Wireframing, Prototyping, Human-Centered Design, Git, GitHub, VS Code.
+* **Metodologi & Riset**: Penulisan Karya Ilmiah, Riset Metodologis.
 
 ---
 
@@ -129,27 +131,16 @@ Berikut adalah daftar proyek pengembangan perangkat lunak yang telah saya rancan
 ---
 
 ## 🏅 SERTIFIKASI PROFESIONAL
-
-1. **Google Skills Public Profile (Silver League • 915 pts)** – *Google Skills* ([Profil Resmi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb))
 1. **Certified LLM Security Expert (CLLMSE) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/2a8bfb57febd5a1e))
 2. **Certified LLM Security Professional (CLLMSP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/b1dbf94f23d0180d))
-5. **Certified Cybersecurity Educator Professional (CCEP)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
-5. **Siswa Tersertifikasi Gemini (Universitas) (2026–2029)** – *Google for Education (Gemini Academy)*
-6. **Gen AI: Beyond the Chatbot** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
-7. **Machine Learning Operations (MLOps) for Generative AI** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
-8. **AI-Powered Performance Ads Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
-9. **Google Analytics Certification (2026)** – *Skillshop* ([Verifikasi](https://www.credential.net/fed13720-838c-4f0e-93cc-63edadecc08c))
-10. **Membangun Aplikasi Gen AI dengan Microsoft Azure** – *Dicoding Indonesia* (Partner Microsoft)
-11. **Prompt Engineering untuk Software Developer** – *Dicoding Indonesia*
-10. **Belajar Machine Learning untuk Pemula** – *Dicoding Indonesia*
-11. **Data Science dengan Microsoft Fabric** – *Dicoding Indonesia*
-12. **Belajar Data Science** – *Dicoding Indonesia*
-13. **Belajar Fundamental Pemrosesan Data** – *Dicoding Indonesia*
-14. **Belajar Dasar Structured Query Language (SQL)** – *Dicoding Indonesia*
-15. **Belajar Dasar Google Cloud** – *Dicoding Indonesia*
-16. **Belajar Dasar AI** – *Dicoding Indonesia*
-17. **Memulai Pemrograman dengan Python** – *Dicoding Indonesia*
-18. **Financial Literacy** – *Dicoding Indonesia*
+3. **Certified Cybersecurity Educator Professional (CCEP) (2026)** – *Red Team Leaders* ([Verifikasi](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
+4. **Siswa Tersertifikasi Gemini (Universitas) (2026–2029)** – *Google for Education (Gemini Academy)*
+5. **MLOps for Generative AI (2026)** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
+6. **Gen AI: Beyond the Chatbot (2026)** – *Google Skills* ([Verifikasi](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
+7. **Membangun Aplikasi Gen AI dengan Microsoft Azure** – *Dicoding Indonesia*
+8. **Prompt Engineering untuk Software Developer** – *Dicoding Indonesia*
+9. **AI-Powered Performance Ads Certification (2026)** – *Skillshop / Accredible* ([Verifikasi](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
+10. **Google Analytics Certification (2026)** – *Skillshop / Accredible* ([Verifikasi](https://www.credential.net/fed13720-838c-4f0e-93cc-63edadecc08c))
 
 ---
 

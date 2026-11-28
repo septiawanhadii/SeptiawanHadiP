@@ -1,5 +1,5 @@
 # RESUME — SEPTIAWAN HADI PRASETYO
-**Software Engineer | Fullstack Developer | AI System Engineer**
+**Fullstack Developer (Web & Mobile) | AI Engineer | Local AI Builder**
 
 📍 Ciwidey, Bandung Regency, West Java, Indonesia  
 ✉️ [septiawanhadi38@gmail.com](mailto:septiawanhadi38@gmail.com) | 📞 [+62 821-1252-1412](https://wa.me/6282112521412)  
@@ -8,15 +8,16 @@
 ---
 
 ### EXECUTIVE SUMMARY
-Active 7th-semester Software Engineering student at Universitas Pendidikan Indonesia (UPI) with hands-on industry internship experience as a **Software Engineer** at **Nix Offset** and **Fullstack Developer** at **Diskominfo Bandung Regency**. Specialized in End-to-End application development (Web & Mobile React Native/Expo), UI/UX prototyping (Figma), system API integration, and Artificial Intelligence implementation (Azure Gen AI, MLOps, Prompt Engineering, Machine Learning). Skilled at architecting data-efficient, user-centric software solutions tailored for practical business impact.
+Active 7th-semester Software Engineering student at Universitas Pendidikan Indonesia (UPI) with hands-on industry internship experience as a **Fullstack Developer** at **Diskominfo Bandung Regency** and **Software Engineer** at **Nix Offset**. Specialized in end-to-end application development across Web and Mobile (React Native/Expo/Next.js), backend engineering (Express.js, FastAPI, Laravel), database design (PostgreSQL, MySQL), and practical AI implementation — including Local LLM deployment (Ollama), Generative AI (Azure, GCP), MLOps, and Prompt Engineering. Passionate about building production-ready, AI-augmented software that solves real-world problems.
 
 ---
 
 ### CORE SKILLS
-* **Programming Languages**: Python, JavaScript, SQL, HTML5, CSS3.
-* **Frameworks & Frontend/Mobile**: React Native, Expo, Next.js, React, RESTful APIs.
-* **Backend & Database**: Fullstack Engineering, Relational SQL Databases, Server Logic, System Integration.
-* **AI, Data & Cloud**: Generative AI (Microsoft Azure), MLOps, Prompt Engineering, Machine Learning, Data Science, Google Cloud Platform (GCP), Microsoft Fabric.
+* **Programming Languages**: Python, JavaScript (ES6+), PHP, SQL, HTML5, CSS3.
+* **Frontend & Mobile**: React, Next.js, React Native (Expo).
+* **Backend & API**: Express.js (Node.js), FastAPI (Python), Laravel (PHP), RESTful APIs, System Integration.
+* **Databases**: PostgreSQL, MySQL, Relational Database Design.
+* **AI, Local AI & Cloud**: Generative AI (Microsoft Azure, GCP), Local LLM Deployment (Ollama), MLOps, Prompt Engineering, Machine Learning, Data Science, Microsoft Fabric, Firebase.
 * **UI/UX & Tools**: Figma, Wireframing, Prototyping, Human-Centered Design (HCD), Git/GitHub, VS Code.
 * **Languages & Methodologies**: Indonesian (Native), English (Professional Working), Research Methodology, Technical Writing.
 
@@ -69,16 +70,11 @@ Active 7th-semester Software Engineering student at Universitas Pendidikan Indon
 * **Certified LLM Security Professional (CLLMSP) (2026)** – *Red Team Leaders* ([Verified](https://courses.redteamleaders.com/exam-completion/b1dbf94f23d0180d))
 * **Certified Cybersecurity Educator Professional (CCEP) (2026)** – *Red Team Leaders* ([Verified](https://courses.redteamleaders.com/exam-completion/7674bb81943f93e5))
 * **Gemini Certified Student (University) (2026–2029)** – *Google for Education (Gemini Academy)*
-* **Gen AI: Beyond the Chatbot (2026)** – *Google Skills* ([Verified Badge](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
 * **Machine Learning Operations (MLOps) for Generative AI (2026)** – *Google Skills* ([Verified Badge](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25536617))
-* **AI-Powered Performance Ads Certification (2026)** – *Skillshop / Accredible* ([Verified](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
-* **Google Analytics Certification (2026)** – *Skillshop / Accredible* ([Verified](https://www.credential.net/fed13720-838c-4f0e-93cc-63edadecc08c))
+* **Gen AI: Beyond the Chatbot (2026)** – *Google Skills* ([Verified Badge](https://www.skills.google/public_profiles/9a2937ac-b60e-4a01-af73-ff809612bbeb/badges/25537467))
 * **Building Gen AI Apps with Microsoft Azure** – *Dicoding Indonesia*
 * **Prompt Engineering for Software Developers** – *Dicoding Indonesia*
-* **Machine Learning for Beginners** – *Dicoding Indonesia*
-* **Data Science with Microsoft Fabric** – *Dicoding Indonesia*
-* **Structured Query Language (SQL) Fundamentals** – *Dicoding Indonesia*
-* **Google Cloud Platform Fundamentals** – *Dicoding Indonesia*
+* **AI-Powered Performance Ads Certification (2026)** – *Skillshop / Accredible* ([Verified](https://www.credential.net/0b6288c1-3701-4dfa-8b87-9e12ca923796))
 
 ---
 
