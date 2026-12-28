@@ -121,7 +121,7 @@ export const ProfilePanel: React.FC<ProfilePanelProps> = ({
                   playsInline
                   className="w-full h-full object-cover"
                 >
-                  <source src="/profile.mp4" type="video/mp4" />
+                  <source src="./profile.mp4" type="video/mp4" />
                 </video>
                 <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/75 via-black/30 to-transparent text-[#f7f5ef] text-xs">
                   Ciwidey · Bandung, Indonesia

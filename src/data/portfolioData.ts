@@ -550,25 +550,25 @@ export const CERTIFICATES: CertificateItem[] = [
   {
     name: 'Certified LLM Security Expert (CLLMSE)',
     issuer: 'Red Team Leaders',
-    url: '/Certified%20LLM%20Security%20Expert%20(CLLMSE).pdf',
+    url: './Certified%20LLM%20Security%20Expert%20(CLLMSE).pdf',
     isLocalPdf: true,
   },
   {
     name: 'Certified LLM Security Professional (CLLMSP)',
     issuer: 'Red Team Leaders',
-    url: '/Certified%20LLM%20Security%20Professional%20(CLLMSP).pdf',
+    url: './Certified%20LLM%20Security%20Professional%20(CLLMSP).pdf',
     isLocalPdf: true,
   },
   {
     name: 'Certified Cybersecurity Educator Professional (CCEP)',
     issuer: 'Red Team Leaders',
-    url: '/Sertif%20Cybersecurity.pdf',
+    url: './Sertif%20Cybersecurity.pdf',
     isLocalPdf: true,
   },
   {
     name: 'Siswa Tersertifikasi Gemini (Universitas)',
     issuer: 'Google for Education (Gemini Academy)',
-    url: '/Gemini%20Academy.pdf',
+    url: './Gemini%20Academy.pdf',
     isLocalPdf: true,
   },
   {

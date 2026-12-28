@@ -66,7 +66,7 @@ export const TopNav: React.FC<TopNavProps> = ({
 
         {/* Zone 3: Single Primary Action */}
         <a
-          href="/cv-septiawan/"
+          href="./cv-septiawan/"
           className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#2d6a4f] text-[#f7f5ef] hover:bg-[#23543e] transition-colors whitespace-nowrap shrink-0"
         >
           <FileText className="w-3.5 h-3.5" aria-hidden="true" />
