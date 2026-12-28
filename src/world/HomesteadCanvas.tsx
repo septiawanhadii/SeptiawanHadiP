@@ -257,6 +257,7 @@ export const HomesteadCanvas: React.FC<HomesteadCanvasProps> = ({
     let lastAmbientSpawn = 0;
     let lastUiSync = 0;
     let prevActivity: ActivityId | null = null;
+    let hoveredPanelId: 'profile' | 'showcase' | 'journey' | null = null;
 
     // Keyboard state
     const keys = new Set<string>();
@@ -307,17 +308,63 @@ export const HomesteadCanvas: React.FC<HomesteadCanvasProps> = ({
       'panel-journey',
     ]);
 
+    const PANEL_BADGE_STYLES: Record<
+      'profile' | 'showcase' | 'journey',
+      { bg: string; border: string; iconSvg: string }
+    > = {
+      profile: {
+        bg: '#2d6a4f',
+        border: '#b7e4c7',
+        iconSvg:
+          '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>',
+      },
+      showcase: {
+        bg: '#c86d3b',
+        border: '#f6d5b8',
+        iconSvg:
+          '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>',
+      },
+      journey: {
+        bg: '#3a6ea5',
+        border: '#c2daf2',
+        iconSvg:
+          '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
+      },
+    };
+    const labelTextMap = new Map<string, HTMLSpanElement>();
+
     if (labelContainer) {
       labelContainer.innerHTML = '';
       for (const marker of world.interactables) {
         if (!visibleMarkerIds.has(marker.id)) continue;
         const btn = document.createElement('button');
         btn.type = 'button';
-        const isPanel = marker.kind === 'panel';
-        btn.className = isPanel
-          ? 'pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 px-2.5 py-1 rounded-md text-[11px] font-semibold tracking-tight whitespace-nowrap shadow-md transition-transform hover:scale-105 cursor-pointer bg-[#2d6a4f] text-[#f7f5ef] border border-[#f7f5ef]/25'
-          : 'pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded-md text-[11px] font-medium whitespace-nowrap shadow-sm transition-transform hover:scale-105 cursor-pointer bg-[#f6f3ec]/95 text-[#1b261e] border border-[#1b261e]/15';
-        btn.textContent = langRef.current === 'en' ? marker.labelEn : marker.labelId;
+        const isPanel = marker.kind === 'panel' && marker.panelId;
+
+        if (isPanel && marker.panelId) {
+          const st = PANEL_BADGE_STYLES[marker.panelId];
+          btn.className =
+            'pointer-events-auto absolute inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold tracking-tight whitespace-nowrap shadow-lg transition-colors cursor-pointer text-[#f7f5ef] border-2';
+          btn.style.backgroundColor = st.bg;
+          btn.style.borderColor = st.border;
+          btn.innerHTML = `${st.iconSvg}<span data-label></span><span aria-hidden="true" class="opacity-85 text-[11px] font-semibold">↗</span>`;
+          const span = btn.querySelector('[data-label]') as HTMLSpanElement;
+          span.textContent = langRef.current === 'en' ? marker.labelEn : marker.labelId;
+          labelTextMap.set(marker.id, span);
+
+          const pid = marker.panelId;
+          btn.addEventListener('pointerenter', () => {
+            hoveredPanelId = pid;
+          });
+          btn.addEventListener('pointerleave', () => {
+            if (hoveredPanelId === pid) hoveredPanelId = null;
+          });
+        } else {
+          btn.className =
+            'pointer-events-auto absolute px-2 py-0.5 rounded-md text-[11px] font-medium whitespace-nowrap shadow-sm transition-transform hover:scale-105 cursor-pointer bg-[#f6f3ec]/95 text-[#1b261e] border border-[#1b261e]/15';
+          btn.textContent = langRef.current === 'en' ? marker.labelEn : marker.labelId;
+        }
+
         btn.addEventListener('click', (e) => {
           e.stopPropagation();
           if (marker.kind === 'activity' && marker.activityId) {
@@ -406,6 +453,12 @@ export const HomesteadCanvas: React.FC<HomesteadCanvasProps> = ({
       raycaster.setFromCamera(_rayMouse, camera);
       const hits = raycaster.intersectObjects(proxyMeshes, false);
       renderer.domElement.style.cursor = hits.length > 0 ? 'pointer' : 'grab';
+      if (hits.length > 0) {
+        const hitMarker = world.interactables.find((m) => m.proxy === hits[0].object);
+        hoveredPanelId = hitMarker?.kind === 'panel' && hitMarker.panelId ? hitMarker.panelId : null;
+      } else {
+        hoveredPanelId = null;
+      }
     };
 
     renderer.domElement.addEventListener('pointerdown', onPointerDown);
@@ -863,6 +916,25 @@ export const HomesteadCanvas: React.FC<HomesteadCanvasProps> = ({
         if (c.position.x > 34) c.position.x = -34;
       }
 
+      // --- Animate Interactive Portfolio Landmarks (pulsing ground beacon rings + hover pop + gentle scarecrow sway) ---
+      for (let i = 0; i < world.landmarks.length; i++) {
+        const lm = world.landmarks[i];
+        const isHovered = hoveredPanelId === lm.panelId;
+        const pulse = (Math.sin(elapsed * 2.7 + lm.phase) + 1) * 0.5;
+        const targetGroupScale = isHovered ? 1.09 : 1.0;
+        const sc = THREE.MathUtils.damp(lm.group.scale.x, targetGroupScale, 10, dt);
+        lm.group.scale.setScalar(sc);
+
+        const ringScale = (isHovered ? 1.16 : 0.94) + pulse * (isHovered ? 0.14 : 0.16);
+        lm.ringMesh.scale.setScalar(ringScale);
+        lm.ringMat.opacity = isHovered ? 0.95 : 0.48 + (1 - pulse) * 0.4;
+        lm.haloMat.opacity = isHovered ? 0.36 : 0.12 + (1 - pulse) * 0.12;
+
+        if (lm.swayPart) {
+          lm.swayPart.rotation.z = Math.sin(elapsed * 1.65 + lm.phase) * 0.045;
+        }
+      }
+
       // --- Smooth Camera Damping (Preset or Follow) ---
       if (cameraPreset === 'follow') {
         _camGoalTarget.set(simState.playerX, floorY + 0.9, simState.playerZ);
@@ -904,10 +976,18 @@ export const HomesteadCanvas: React.FC<HomesteadCanvasProps> = ({
             const inTopLeftHud = sx < 296 && sy < 198;
             const insideBounds = sx > 44 && sx < w - 44 && sy > 76 && sy < h - 112 && !inTopLeftHud;
             if (inFront && insideBounds) {
-              el.style.display = 'block';
-              el.style.transform = `translate(-50%, -50%) translate3d(${sx.toFixed(1)}px, ${sy.toFixed(1)}px, 0)`;
+              el.style.display = marker.kind === 'panel' ? 'inline-flex' : 'block';
+              const isPanelHovered = marker.kind === 'panel' && marker.panelId === hoveredPanelId;
+              const bobY = marker.kind === 'panel' ? Math.sin(elapsed * 2.7 + (marker.panelId === 'showcase' ? 1.9 : marker.panelId === 'journey' ? 3.7 : 0)) * 3.5 : 0;
+              const scaleCss = isPanelHovered ? 1.08 : 1.0;
+              el.style.transform = `translate(-50%, -50%) translate3d(${sx.toFixed(1)}px, ${(sy + bobY).toFixed(1)}px, 0) scale(${scaleCss})`;
               const text = isEn ? marker.labelEn : marker.labelId;
-              if (el.textContent !== text) el.textContent = text;
+              const span = labelTextMap.get(marker.id);
+              if (span) {
+                if (span.textContent !== text) span.textContent = text;
+              } else if (el.textContent !== text) {
+                el.textContent = text;
+              }
             } else {
               el.style.display = 'none';
             }

@@ -10,6 +10,8 @@ export interface WorldTextures {
   plasterMap: THREE.CanvasTexture;
   roofMap: THREE.CanvasTexture;
   stoneMap: THREE.CanvasTexture;
+  showcaseBoardMap: THREE.CanvasTexture;
+  scarecrowPlaidMap: THREE.CanvasTexture;
   shadowDisc: THREE.CanvasTexture;
   dispose: () => void;
 }
@@ -186,7 +188,58 @@ export function createWorldTextures(maxAnisotropy: number): WorldTextures {
   }
   const stoneMap = configureTexture(new THREE.CanvasTexture(stoneCanvas), 2, 2, true, maxAnisotropy);
 
-  // 7. Radial soft contact shadow disc
+  // 7. Showcase Karya Mini Portfolio Gallery Board Texture
+  const [boardCanvas, bCtx] = makeCanvas(256);
+  bCtx.fillStyle = '#f6f3ec';
+  bCtx.fillRect(0, 0, 256, 256);
+  // Header accent strip
+  bCtx.fillStyle = '#c86d3b';
+  bCtx.fillRect(14, 14, 228, 36);
+  bCtx.fillStyle = '#f7f5ef';
+  bCtx.font = 'bold 20px sans-serif';
+  bCtx.textAlign = 'center';
+  bCtx.textBaseline = 'middle';
+  bCtx.fillText('SHOWCASE KARYA', 128, 33);
+  // 4 mini portfolio cards grid
+  const cards: Array<[number, number, string, string]> = [
+    [16, 62, '#2d6a4f', '#95d5b2'],
+    [134, 62, '#3a6ea5', '#a9d6e5'],
+    [16, 152, '#c86d3b', '#f4d5b2'],
+    [134, 152, '#4b5d52', '#d8e2dc'],
+  ];
+  for (const [cx, cy, topHex, barHex] of cards) {
+    bCtx.fillStyle = '#e8e3d8';
+    bCtx.fillRect(cx, cy, 106, 78);
+    bCtx.fillStyle = topHex;
+    bCtx.fillRect(cx + 6, cy + 6, 94, 34);
+    bCtx.fillStyle = barHex;
+    bCtx.fillRect(cx + 12, cy + 16, 46, 12);
+    bCtx.fillStyle = '#1b261e';
+    bCtx.fillRect(cx + 6, cy + 48, 72, 7);
+    bCtx.fillStyle = '#738277';
+    bCtx.fillRect(cx + 6, cy + 61, 56, 5);
+  }
+  const showcaseBoardMap = configureTexture(new THREE.CanvasTexture(boardCanvas), 1, 1, true, maxAnisotropy);
+  showcaseBoardMap.wrapS = THREE.ClampToEdgeWrapping;
+  showcaseBoardMap.wrapT = THREE.ClampToEdgeWrapping;
+
+  // 8. Cozy Forest-Green Plaid Flannel Texture for Profile Scarecrow
+  const [plaidCanvas, plCtx] = makeCanvas(128);
+  plCtx.fillStyle = '#2d6a4f';
+  plCtx.fillRect(0, 0, 128, 128);
+  plCtx.fillStyle = 'rgba(246, 243, 236, 0.25)';
+  for (let i = 0; i < 128; i += 32) {
+    plCtx.fillRect(i, 0, 6, 128);
+    plCtx.fillRect(0, i, 128, 6);
+  }
+  plCtx.fillStyle = 'rgba(200, 109, 59, 0.42)';
+  for (let i = 14; i < 128; i += 32) {
+    plCtx.fillRect(i, 0, 4, 128);
+    plCtx.fillRect(0, i, 128, 4);
+  }
+  const scarecrowPlaidMap = configureTexture(new THREE.CanvasTexture(plaidCanvas), 2, 2, true, maxAnisotropy);
+
+  // 9. Radial soft contact shadow disc
   const [shadowCanvas, shCtx] = makeCanvas(128);
   const grad = shCtx.createRadialGradient(64, 64, 6, 64, 64, 60);
   grad.addColorStop(0, 'rgba(18, 28, 20, 0.52)');
@@ -207,6 +260,8 @@ export function createWorldTextures(maxAnisotropy: number): WorldTextures {
     plasterMap,
     roofMap,
     stoneMap,
+    showcaseBoardMap,
+    scarecrowPlaidMap,
     shadowDisc,
   ];
 
@@ -220,6 +275,8 @@ export function createWorldTextures(maxAnisotropy: number): WorldTextures {
     plasterMap,
     roofMap,
     stoneMap,
+    showcaseBoardMap,
+    scarecrowPlaidMap,
     shadowDisc,
     dispose: () => {
       all.forEach((t) => t.dispose());
