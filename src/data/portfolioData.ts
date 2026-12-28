@@ -29,14 +29,14 @@ export interface EducationItem {
 export interface ProjectLink {
   label: LocalizedText;
   href: string;
-  kind: 'figma' | 'drive' | 'doc' | 'web' | 'github' | 'expo' | 'dataset';
+  kind: 'figma' | 'drive' | 'doc' | 'web' | 'github' | 'expo' | 'dataset' | 'model';
 }
 
 export interface ProjectItem {
   id: string;
   index: string;
   title: string;
-  category: 'web' | 'mobile' | 'desktop' | 'dataset';
+  category: 'web' | 'mobile' | 'desktop' | 'dataset' | 'ai';
   typeLabel: string;
   description: LocalizedText;
   links: ProjectLink[];
@@ -480,6 +480,24 @@ export const PROJECTS: ProjectItem[] = [
         label: { id: 'Dataset (Kaggle)', en: 'Dataset (Kaggle)' },
         href: 'https://www.kaggle.com/datasets/septiawanhadip/modul-spok',
         kind: 'dataset',
+      },
+    ],
+  },
+  {
+    id: 'pak-alvi-gemma4-e4b',
+    index: '09',
+    title: 'Pak Alvi — Tutor Pernapasan Anak SD (Gemma 4 E4B)',
+    category: 'ai',
+    typeLabel: 'LLM Fine-Tuning · AI',
+    description: {
+      id: 'Model bahasa hasil fine-tuning LoRA dari google/gemma-4-E4B-it (Unsloth, 301 data instruksi) sebagai tutor AI berbahasa Indonesia untuk siswa SD kelas 5–6 pada topik Sistem Pernapasan Manusia di aplikasi PulmoEdu. Dilengkapi pengujian keamanan prompt injection (13/16 tahan, 3/3 tahan konten tidak pantas).',
+      en: 'LoRA fine-tuned language model based on google/gemma-4-E4B-it (Unsloth, 301 instruction pairs) serving as an Indonesian AI tutor for grade 5–6 elementary students on the Human Respiratory System inside PulmoEdu. Evaluated with a 16-case prompt-injection safety suite (13/16 defended, 3/3 inappropriate content blocked).',
+    },
+    links: [
+      {
+        label: { id: 'Model (Hugging Face)', en: 'Model (Hugging Face)' },
+        href: 'https://huggingface.co/SeptiCloud/pak-alvi-gemma4-e4b',
+        kind: 'model',
       },
     ],
   },

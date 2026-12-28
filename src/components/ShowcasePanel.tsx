@@ -27,7 +27,7 @@ export const ShowcasePanel: React.FC<ShowcasePanelProps> = ({
 
   const filterTabs: Array<{ id: ShowcaseFilter; labelId: string; labelEn: string }> = [
     { id: 'all', labelId: 'Semua', labelEn: 'All' },
-    { id: 'projects', labelId: 'Proyek (8)', labelEn: 'Projects (8)' },
+    { id: 'projects', labelId: `Proyek (${PROJECTS.length})`, labelEn: `Projects (${PROJECTS.length})` },
     { id: 'uiux', labelId: 'UI/UX (2)', labelEn: 'UI/UX (2)' },
     { id: 'publications', labelId: 'Publikasi (4)', labelEn: 'Publications (4)' },
     { id: 'certificates', labelId: `Sertifikat (${CERTIFICATES.length})`, labelEn: `Certificates (${CERTIFICATES.length})` },
