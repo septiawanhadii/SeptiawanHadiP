@@ -4,12 +4,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio Septiawan Hadi Prasetyo</title>
+  <title>Septiawan Hadi Prasetyo — Software Engineer</title>
   <meta name="description"
-    content="Portofolio pribadi berisi biodata dan proyek: SagaHealth & Website Profile Sekolah SLB Raudhatul Zannah." />
-  <meta property="og:title" content="Portofolio Septiawan Hadi Prasetyo" />
+    content="Septiawan Hadi Prasetyo, software engineer dari Bandung. Membangun PulmoEdu dengan AI tutor Pak Alvi, SagaHealth, dan SafeTana. Penulis pertama artikel jurnal BIKFOKES Universitas Indonesia." />
+  <meta name="author" content="Septiawan Hadi Prasetyo" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://septiawanhadii.github.io/SeptiawanHadiP/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Portofolio Septiawan Hadi Prasetyo" />
+  <meta property="og:title" content="Septiawan Hadi Prasetyo — Software Engineer" />
   <meta property="og:description"
-    content="Portofolio pribadi berisi biodata dan proyek: SagaHealth & Website Profile Sekolah SLB Raudhatul Zannah." />
+    content="Software engineer dari Bandung. Membangun PulmoEdu dengan AI tutor Pak Alvi, SagaHealth, dan SafeTana. Penulis pertama artikel jurnal BIKFOKES Universitas Indonesia." />
+  <meta property="og:url" content="https://septiawanhadii.github.io/SeptiawanHadiP/" />
+  <meta property="og:image" content="https://septiawanhadii.github.io/SeptiawanHadiP/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Septiawan Hadi Prasetyo — Software Engineer" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="profile:first_name" content="Septiawan Hadi" />
+  <meta property="profile:last_name" content="Prasetyo" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Septiawan Hadi Prasetyo — Software Engineer" />
+  <meta name="twitter:description"
+    content="Software engineer dari Bandung. Membangun PulmoEdu dengan AI tutor Pak Alvi, SagaHealth, dan SafeTana." />
+  <meta name="twitter:image" content="https://septiawanhadii.github.io/SeptiawanHadiP/og-image.png" />
+
+  <!-- Structured data: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Septiawan Hadi Prasetyo",
+    "url": "https://septiawanhadii.github.io/SeptiawanHadiP/",
+    "image": "https://septiawanhadii.github.io/SeptiawanHadiP/og-image.png",
+    "jobTitle": "Software Engineer",
+    "description": "Software engineer dari Bandung yang membangun aplikasi web dan AI: PulmoEdu dengan AI tutor Pak Alvi, SagaHealth, dan SafeTana.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bandung",
+      "addressRegion": "Jawa Barat",
+      "addressCountry": "ID"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Universitas Pendidikan Indonesia"
+    },
+    "knowsAbout": [
+      "JavaScript", "TypeScript", "React", "Next.js", "Node.js",
+      "Artificial Intelligence", "Large Language Models", "AI Security"
+    ],
+    "sameAs": [
+      "https://github.com/septiawanhadii",
+      "https://www.linkedin.com/in/septiawanhadi",
+      "https://huggingface.co/SeptiCloud"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -19,6 +74,45 @@
 
 <body class="bg-[#dce7dc] text-[#1b261e] antialiased overflow-hidden selection:bg-[#2d6a4f] selection:text-[#f7f5ef]">
   <div id="root"></div>
+
+  <!-- Konten statis untuk crawler & pengunjung tanpa JavaScript.
+       React menggantikan tampilan ini saat aplikasi berjalan. -->
+  <noscript>
+    <main>
+      <h1>Septiawan Hadi Prasetyo — Software Engineer</h1>
+      <p>Software engineer dari Bandung, Jawa Barat. Mahasiswa Rekayasa Perangkat Lunak
+        Universitas Pendidikan Indonesia. Membangun aplikasi web dan AI yang dipakai
+        pengguna nyata, dan menulis tentang keamanan AI.</p>
+
+      <h2>Proyek</h2>
+      <ul>
+        <li><strong>PulmoEdu</strong> — aplikasi edukasi pernapasan untuk siswa sekolah dasar
+          dengan AI tutor Pak Alvi, model bahasa Gemma 4 E4B hasil fine-tuning sendiri.
+          <a href="https://pulmo-edu.vercel.app">pulmo-edu.vercel.app</a></li>
+        <li><strong>Pak Alvi</strong> — model AI tutor berbahasa Indonesia, dirilis publik di
+          Hugging Face lengkap dengan hasil uji prompt injection.
+          <a href="https://huggingface.co/SeptiCloud/pak-alvi-gemma4-e4b">huggingface.co/SeptiCloud/pak-alvi-gemma4-e4b</a></li>
+        <li><strong>SagaHealth</strong> — sistem skrining risiko penyakit berat berbasis web
+          dengan rekomendasi, mood tracker, dan chatbot pendukung.</li>
+        <li><strong>SafeTana</strong> — aplikasi web pemantauan bencana dan kesehatan berbasis AI.
+          <a href="https://safetana.vercel.app">safetana.vercel.app</a></li>
+      </ul>
+
+      <h2>Publikasi</h2>
+      <p>Penulis pertama artikel "Perancangan dan Implementasi Sistem Skrining Risiko Penyakit
+        Berat Berbasis Web dengan Fitur Rekomendasi, Mood Tracker, dan Chatbot Pendukung",
+        BIKFOKES, Universitas Indonesia, Vol. 6 No. 3.
+        <a href="https://scholarhub.ui.ac.id/bikfokes/vol6/iss3/2">scholarhub.ui.ac.id/bikfokes/vol6/iss3/2</a></p>
+
+      <h2>Kontak &amp; tautan</h2>
+      <ul>
+        <li><a href="https://github.com/septiawanhadii">GitHub — septiawanhadii</a></li>
+        <li><a href="https://www.linkedin.com/in/septiawanhadi">LinkedIn — septiawanhadi</a></li>
+        <li><a href="https://huggingface.co/SeptiCloud">Hugging Face — SeptiCloud</a></li>
+      </ul>
+    </main>
+  </noscript>
+
   <script type="module" src="/src/main.tsx"></script>
 </body>
 
