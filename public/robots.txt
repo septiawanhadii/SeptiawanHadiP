@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://septiawanhadii.github.io/SeptiawanHadiP/sitemap.xml
